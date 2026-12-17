@@ -2,6 +2,6 @@
 
 int main(void)
 {
-    printf("Kizza
+    printf("Kizza Maurice\n");
     return 0;
 }
